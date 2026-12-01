@@ -1,5 +1,7 @@
 from selenium import webdriver
 from selenium.webdriver.common.by import By
+
+
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 import math
@@ -34,6 +36,7 @@ try:
 
     button = browser.find_element(By.CSS_SELECTOR, "[id='solve']")
     button.click()
+
 
 finally:
     # ожидание чтобы визуально оценить результаты прохождения скрипта

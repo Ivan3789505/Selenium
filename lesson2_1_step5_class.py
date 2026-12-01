@@ -13,30 +13,31 @@ try:
     browser.get(link)
 
     # Считать значение для переменной x
-    # val = browser.find_element(By.ID, "#input_value")
     x_element = browser.find_element(By.CSS_SELECTOR, "[id='input_value']")
     x = x_element.text
+    
+    # Посчитать математическую функцию от x.
     y = calc(x)
 
     # Ввести ответ в текстовое поле.
-    inp = browser.find_element(By.CSS_SELECTOR, "[id='answer']")
-    inp.send_keys(y)
+    inp_element = browser.find_element(By.CSS_SELECTOR, "[id='answer']")
+    inp_element.send_keys(y)
 
     # Отметить checkbox "I'm the robot".
-    option1 = browser.find_element(By.CSS_SELECTOR, "[id='robotCheckbox']")
-    option1.click()
+    option1_element = browser.find_element(By.CSS_SELECTOR, "[id='robotCheckbox']")
+    option1_element.click()
 
     # Выбрать radiobutton "Robots rule!".
-    option2 = browser.find_element(By.CSS_SELECTOR, "[for='robotsRule']")
-    option2.click()
+    option2_element = browser.find_element(By.CSS_SELECTOR, "[for='robotsRule']")
+    option2_element.click()
 
 
 
 
     # Нажать на кнопку Submit.
   
-    button = browser.find_element(By.CSS_SELECTOR, "button.btn")
-    button.click()
+    button_element = browser.find_element(By.CSS_SELECTOR, "[type='submit']")
+    button_element.click()
 
     time.sleep(5)
 
